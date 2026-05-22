@@ -1,0 +1,80 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  overflow: hidden;
+  font-family: Menlo, Consolas, monospace;
+}
+
+#stage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: #ffffff;
+}
+
+#qr-grid {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+
+  display: grid;
+  grid-template-columns: repeat(2, 240px);
+  grid-template-rows: repeat(2, 240px);
+  gap: 120px;
+}
+
+.qr {
+  width: 240px;
+  height: 240px;
+  image-rendering: pixelated;
+  cursor: crosshair;
+}
+
+#void-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.void-window {
+  position: absolute;
+  width: 150px;
+  height: 58px;
+
+  background: #ffffff;
+  border: 1px solid #bdbdbd;
+  border-radius: 8px;
+
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+
+  font-size: 12px;
+  color: #000;
+}
+
+.void-titlebar {
+  height: 18px;
+  background: #e9e9e9;
+  border-bottom: 1px solid #d2d2d2;
+  display: flex;
+  align-items: center;
+  padding-left: 7px;
+  box-sizing: border-box;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #cfcfcf;
+  margin-right: 5px;
+}
+
+.void-content {
+  padding: 7px;
+  box-sizing: border-box;
+  white-space: pre;
+}
